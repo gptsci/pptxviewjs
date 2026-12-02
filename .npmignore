@@ -1,0 +1,142 @@
+# === NPM Ignore File for PptxViewJS ===
+# This file controls what gets excluded from the published npm package
+# Only include essential files for library consumers
+
+# Development files and configs
+.git/
+.github/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build and development configs
+rollup.config.mjs
+jest.config.js
+eslint.config.mjs
+.babelrc
+.babelrc.json
+babel.config.*
+.eslintrc.*
+.prettierrc.*
+tsconfig.json
+
+# Test files and directories
+test/
+tests/
+spec/
+__tests__/
+__mocks__/
+*.test.js
+*.spec.js
+*.test.ts
+*.spec.ts
+coverage/
+.nyc_output/
+*.lcov
+
+# Development scripts and tools
+scripts/
+cli/
+*.sh
+start-*.js
+serve-*.js
+comparison-server.js
+*-server.js
+
+# Example and demo files
+examples/
+public/
+index.html
+favicon.ico
+
+# Development dependencies and caches
+node_modules/
+.npm
+.cache/
+.parcel-cache/
+temp/
+tmp/
+.rpt2_cache/
+.rts2_cache_*/
+
+# Upload and extracted content
+uploads/
+extracted_pptx/
+legend/
+powerpoint_*/
+render_*/
+pptxgenjs*/
+python-pptx/
+generated_pptx/
+
+# Environment and local config files
+.env*
+.npmrc
+.nvmrc
+.node-version
+
+# OS and editor files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Logs and runtime data
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary files
+*.tmp
+*.temp
+debug.*
+demo-*
+
+# Output of 'npm pack'
+*.tgz
+
+# Exclude sourcemaps from published package
+dist/*.map
+dist/**/*.map
+
+# Yarn files
+.yarn-integrity
+.yarn/
+.pnp.*
+
+# Media files (demos/tests)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.pdf
+*.pptx
+*.pptm
+*.ppt
+
+# Documentation drafts
+PROGRESS.md
+DEVELOPMENT.md
+CONTRIBUTING.md
+.claude/
+
+# Deployment files
+.vercel/
+vercel.json
+deploy-*.sh
+netlify.toml
+
+# Published package tracking
+package-lock.json
+yarn.lock

@@ -1,6 +1,6 @@
 {
   "name": "pptxviewjs",
-  "version": "1.1.8",
+  "version": "1.2.0",
   "description": "A JavaScript library for viewing PowerPoint presentations in web browsers using Canvas rendering",
   "main": "dist/PptxViewJS.cjs.js",
   "module": "dist/PptxViewJS.es.js",
@@ -28,7 +28,6 @@
     "build:types": "node ./cli/copy-types.mjs",
     "build:watch": "rollup -c rollup.config.mjs -w",
     "build:production": "cross-env NODE_ENV=production npm run build",
-    "build:public": "rimraf pptxviewjs/public && mkdir -p pptxviewjs/public && cp -r dist types LICENSE README.md package.json pptxviewjs/public/",
     "clean": "npm run build:clean",
     "prebuild": "npm run build:clean",
     "test": "jest",
@@ -46,11 +45,6 @@
     "format:check": "prettier --check \"src/**/*.js\"",
     "quality": "npm run lint && npm run format:check && npm run test:ci",
     "prepublishOnly": "npm run build:production",
-    "vercel-build": "npm run build:min",
-    "deploy": "./tools/deploy-to-vercel.sh",
-    "deploy:force": "./tools/deploy-to-vercel.sh --force",
-    "deploy:prod": "npm run build:min && vercel --prod --yes",
-    "deploy:preview": "npm run build:min && vercel --yes",
     "publish:dry": "npm pack --dry-run",
     "pack:dry": "npm pack --dry-run --ignore-scripts",
     "dev": "rollup -c -w & python3 -m http.server 8080",
@@ -59,8 +53,7 @@
     "serve-https": "python3 -m http.server 8443 --bind 0.0.0.0",
     "benchmark": "node test/benchmark.js",
     "profile": "node --prof test/profile.js",
-    "pptx-to-jpg": "node cli/pptx-converter.js",
-    "convert": "./tools/pptx-to-jpg.sh"
+    "pptx-to-jpg": "node cli/pptx-converter.js"
   },
   "keywords": [
     "pptx",
@@ -99,7 +92,6 @@
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-node-resolve": "^16.0.1",
     "@rollup/plugin-terser": "^0.4.4",
-    "@rollup/rollup-darwin-x64": "4.50.2",
     "babel-jest": "^30.0.5",
     "canvas": "^3.1.2",
     "chart.js": "^4.4.1",
@@ -111,6 +103,7 @@
     "glob": "^11.0.3",
     "jest": "^30.0.5",
     "jest-environment-jsdom": "^30.0.5",
+    "jpeg-js": "0.4.4",
     "jszip": "^3.10.1",
     "multer": "^1.4.5-lts.1",
     "nodemon": "^3.0.1",

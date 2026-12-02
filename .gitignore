@@ -1,0 +1,11 @@
+node_modules/
+dist/
+tools/
+/index.html
+/favicon.ico
+coverage/
+.DS_Store
+.claude/
+validation/render_latest/
+validation/render_latest_sheets/
+*.tgz

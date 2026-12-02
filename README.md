@@ -87,6 +87,17 @@ npm install jszip
 npm install chart.js
 ```
 
+### Fonts
+
+Text is drawn with the fonts available to the page. Most PowerPoint decks use Calibri, which is not installed on many machines; when it is missing, PptxViewJS falls back to a metric-compatible font if one is available (Carlito for Calibri, Caladea for Cambria, Liberation Sans/Arimo for Arial) and only then to a generic font. With a generic fallback, line breaks and table row heights can differ from PowerPoint.
+
+To keep layout consistent everywhere, register a metric-compatible web font before rendering:
+
+```js
+const carlito = new FontFace('Carlito', 'url(/fonts/Carlito-Regular.woff2)');
+document.fonts.add(await carlito.load());
+```
+
 ## 🚀 Universal Compatibility
 
 PptxViewJS works seamlessly in **modern web and Node environments**, thanks to dual ESM and CJS builds and zero runtime dependencies. Whether you're building a web app, an Electron viewer, or a presentation platform, the library adapts automatically to your stack.
@@ -101,9 +112,11 @@ PptxViewJS works seamlessly in **modern web and Node environments**, thanks to d
 
 ### Builds Provided
 
-- **CommonJS**: [`dist/PptxViewJS.cjs.js`](./dist/PptxViewJS.cjs.js)
-- **ES Module**: [`dist/PptxViewJS.es.js`](./dist/PptxViewJS.es.js)
-- **Minified UMD**: [`dist/PptxViewJS.min.js`](./dist/PptxViewJS.min.js)
+Included in the npm package (and on [jsDelivr](https://cdn.jsdelivr.net/npm/pptxviewjs/dist/)); run `npm run build` to produce them locally:
+
+- **CommonJS**: `dist/PptxViewJS.cjs.js`
+- **ES Module**: `dist/PptxViewJS.es.js`
+- **Minified UMD**: `dist/PptxViewJS.min.js`
 
 ## 📖 Documentation
 
@@ -182,6 +195,21 @@ viewer.on('slideChanged', (slideIndex) => console.log(`Now viewing slide ${slide
 ```
 
 
+## 🛠️ Development
+
+The full source is in this repository. To build and test it:
+
+```bash
+npm install
+npm run build        # ES, CJS, UMD and minified bundles in dist/
+npm test             # unit tests (Jest)
+npm run lint         # ESLint on src/
+```
+
+Use `npm run build:watch` to rebuild `dist/` on every change. `validation/pptx/` holds sample decks with PowerPoint reference renders in `validation/powerpoint_jpg/` for checking rendering fidelity.
+
+Rendering bugs are easiest to fix with a sample: please attach a `.pptx` that shows the problem when you open an issue.
+
 ## 🙏 Contributors
 
 Thank you to everyone for the contributions and suggestions! ❤️
@@ -189,7 +217,7 @@ Thank you to everyone for the contributions and suggestions! ❤️
 Special Thanks:
 
 - [Alex Wong](https://ppt.gptsci.com) - Original author and maintainer
-- [gptsci.com](https://gptsci.com) - Project sponsorship and development
+- [ppt.gptsci.com](https://ppt.gptsci.com) - Project sponsorship and development
 
 ## 🌟 Support the Open Source Community
 

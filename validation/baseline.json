@@ -1,0 +1,699 @@
+{
+  "description": "Visual regression baseline: per-slide error scores of renders vs validation/powerpoint_jpg (lower is better; see tools/visual-regression.js). Regenerate with `npm run test:visual:update`.",
+  "generated": "2026-12-02T21:12:41.036Z",
+  "summary": {
+    "slides": 98,
+    "score": 5.365,
+    "layout": 0.422,
+    "ink": 5.178,
+    "detail": 0.643
+  },
+  "slides": {
+    "Background1.jpg": {
+      "score": 2.463,
+      "layout": 0.132,
+      "ink": 3.337,
+      "detail": 0.188,
+      "aspect": 0
+    },
+    "Bubble1.jpg": {
+      "score": 11.789,
+      "layout": 1.117,
+      "ink": 8.387,
+      "detail": 1.648,
+      "aspect": 0
+    },
+    "Bullets1.jpg": {
+      "score": 2.673,
+      "layout": 0.136,
+      "ink": 3.741,
+      "detail": 0.21,
+      "aspect": 0
+    },
+    "Chart1.jpg": {
+      "score": 2.904,
+      "layout": 0.204,
+      "ink": 3.178,
+      "detail": 0.249,
+      "aspect": 0
+    },
+    "Chart2.jpg": {
+      "score": 3.166,
+      "layout": 0.319,
+      "ink": 1.95,
+      "detail": 0.364,
+      "aspect": 0
+    },
+    "Chart3.jpg": {
+      "score": 5.028,
+      "layout": 0.238,
+      "ink": 7.316,
+      "detail": 0.702,
+      "aspect": 0
+    },
+    "Chart4.jpg": {
+      "score": 4.091,
+      "layout": 0.375,
+      "ink": 3.108,
+      "detail": 0.561,
+      "aspect": 0
+    },
+    "Doughnut1.jpg": {
+      "score": 3.422,
+      "layout": 0.255,
+      "ink": 3.515,
+      "detail": 0.504,
+      "aspect": 0
+    },
+    "Font1.jpg": {
+      "score": 3.067,
+      "layout": 0.135,
+      "ink": 4.623,
+      "detail": 0.203,
+      "aspect": 0
+    },
+    "HeaderFooter1.jpg": {
+      "score": 2.219,
+      "layout": 0.151,
+      "ink": 2.51,
+      "detail": 0.186,
+      "aspect": 0
+    },
+    "Hyperlinks1.jpg": {
+      "score": 1.861,
+      "layout": 0.132,
+      "ink": 2.022,
+      "detail": 0.186,
+      "aspect": 0
+    },
+    "Images1.jpg": {
+      "score": 4.063,
+      "layout": 0.255,
+      "ink": 4.926,
+      "detail": 0.301,
+      "aspect": 0
+    },
+    "Master1.jpg": {
+      "score": 3.194,
+      "layout": 0.233,
+      "ink": 3.368,
+      "detail": 0.288,
+      "aspect": 0
+    },
+    "Media1.jpg": {
+      "score": 2.054,
+      "layout": 0.234,
+      "ink": 0.847,
+      "detail": 0.29,
+      "aspect": 0
+    },
+    "MergedCells1.jpg": {
+      "score": 2.822,
+      "layout": 0.229,
+      "ink": 2.608,
+      "detail": 0.274,
+      "aspect": 0
+    },
+    "Notes1.jpg": {
+      "score": 2.16,
+      "layout": 0.081,
+      "ink": 3.482,
+      "detail": 0.116,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p01.jpg": {
+      "score": 6.505,
+      "layout": 0.613,
+      "ink": 4.677,
+      "detail": 0.508,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p02.jpg": {
+      "score": 10.123,
+      "layout": 0.992,
+      "ink": 6.681,
+      "detail": 1.301,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p03.jpg": {
+      "score": 14.995,
+      "layout": 1.701,
+      "ink": 6.261,
+      "detail": 3.467,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p04.jpg": {
+      "score": 12.062,
+      "layout": 1.433,
+      "ink": 4.011,
+      "detail": 3.664,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p05.jpg": {
+      "score": 7.207,
+      "layout": 0.692,
+      "ink": 4.982,
+      "detail": 0.951,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p06.jpg": {
+      "score": 37.296,
+      "layout": 4.309,
+      "ink": 14.33,
+      "detail": 7.647,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p07.jpg": {
+      "score": 4.705,
+      "layout": 0.498,
+      "ink": 2.52,
+      "detail": 0.368,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p08.jpg": {
+      "score": 4.868,
+      "layout": 0.294,
+      "ink": 6.083,
+      "detail": 0.337,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p09.jpg": {
+      "score": 5.815,
+      "layout": 0.556,
+      "ink": 4.051,
+      "detail": 0.575,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p10.jpg": {
+      "score": 5.626,
+      "layout": 0.501,
+      "ink": 4.503,
+      "detail": 0.519,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p11.jpg": {
+      "score": 6.07,
+      "layout": 0.622,
+      "ink": 3.583,
+      "detail": 0.783,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p12.jpg": {
+      "score": 9.332,
+      "layout": 0.979,
+      "ink": 5.147,
+      "detail": 1.571,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p13.jpg": {
+      "score": 3.087,
+      "layout": 0.239,
+      "ink": 3.03,
+      "detail": 0.315,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p14.jpg": {
+      "score": 12.715,
+      "layout": 0.41,
+      "ink": 21.524,
+      "detail": 0.625,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p15.jpg": {
+      "score": 18.383,
+      "layout": 1.588,
+      "ink": 15.494,
+      "detail": 3.902,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p16.jpg": {
+      "score": 8.859,
+      "layout": 0.35,
+      "ink": 13.991,
+      "detail": 0.924,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p17.jpg": {
+      "score": 13.921,
+      "layout": 0.861,
+      "ink": 17.1,
+      "detail": 1.917,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p18.jpg": {
+      "score": 4.924,
+      "layout": 0.379,
+      "ink": 4.879,
+      "detail": 0.588,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p19.jpg": {
+      "score": 11.23,
+      "layout": 0.622,
+      "ink": 14.932,
+      "detail": 0.551,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p20.jpg": {
+      "score": 6.418,
+      "layout": 0.704,
+      "ink": 3.051,
+      "detail": 0.629,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Chart_20250731185728555_p21.jpg": {
+      "score": 10.541,
+      "layout": 1.025,
+      "ink": 7.08,
+      "detail": 1.338,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Image_20250731185931471_p1.jpg": {
+      "score": 2.279,
+      "layout": 0.268,
+      "ink": 0.806,
+      "detail": 0.347,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Image_20250731185931471_p2.jpg": {
+      "score": 5.562,
+      "layout": 0.438,
+      "ink": 5.362,
+      "detail": 0.531,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Image_20250731185931471_p3.jpg": {
+      "score": 2.812,
+      "layout": 0.362,
+      "ink": 0.506,
+      "detail": 0.455,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Image_20250731185931471_p4.jpg": {
+      "score": 2.71,
+      "layout": 0.338,
+      "ink": 0.646,
+      "detail": 0.499,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Image_20250731185931471_p5.jpg": {
+      "score": 4.003,
+      "layout": 0.334,
+      "ink": 3.554,
+      "detail": 0.52,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Master_20250731185919346_p1.jpg": {
+      "score": 1.599,
+      "layout": 0.136,
+      "ink": 1.381,
+      "detail": 0.174,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Master_20250731185919346_p2.jpg": {
+      "score": 3.932,
+      "layout": 0.393,
+      "ink": 2.472,
+      "detail": 0.396,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Master_20250731185919346_p3.jpg": {
+      "score": 5.376,
+      "layout": 0.442,
+      "ink": 4.881,
+      "detail": 0.501,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Master_20250731185919346_p4.jpg": {
+      "score": 2.261,
+      "layout": 0.2,
+      "ink": 1.826,
+      "detail": 0.226,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Master_20250731185919346_p5.jpg": {
+      "score": 5.886,
+      "layout": 0.414,
+      "ink": 6.444,
+      "detail": 0.48,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Master_20250731185919346_p6.jpg": {
+      "score": 1.175,
+      "layout": 0.141,
+      "ink": 0.377,
+      "detail": 0.16,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Shape_20250731185853597_p1.jpg": {
+      "score": 4.219,
+      "layout": 0.253,
+      "ink": 5.313,
+      "detail": 0.246,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Shape_20250731185853597_p2.jpg": {
+      "score": 5.207,
+      "layout": 0.383,
+      "ink": 5.444,
+      "detail": 0.413,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p01.jpg": {
+      "score": 2.467,
+      "layout": 0.158,
+      "ink": 2.95,
+      "detail": 0.2,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p02.jpg": {
+      "score": 17.446,
+      "layout": 2.132,
+      "ink": 4.873,
+      "detail": 2.439,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p03.jpg": {
+      "score": 4.322,
+      "layout": 0.343,
+      "ink": 4.117,
+      "detail": 0.378,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p04.jpg": {
+      "score": 9.976,
+      "layout": 0.828,
+      "ink": 8.943,
+      "detail": 0.79,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p05.jpg": {
+      "score": 4.928,
+      "layout": 0.221,
+      "ink": 7.367,
+      "detail": 0.272,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p06.jpg": {
+      "score": 6.313,
+      "layout": 0.41,
+      "ink": 7.447,
+      "detail": 0.405,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p07.jpg": {
+      "score": 5.808,
+      "layout": 0.448,
+      "ink": 5.737,
+      "detail": 0.624,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p08.jpg": {
+      "score": 3.88,
+      "layout": 0.178,
+      "ink": 5.741,
+      "detail": 0.279,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p09.jpg": {
+      "score": 4.556,
+      "layout": 0.264,
+      "ink": 5.879,
+      "detail": 0.349,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p10.jpg": {
+      "score": 3.983,
+      "layout": 0.172,
+      "ink": 6.063,
+      "detail": 0.28,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p11.jpg": {
+      "score": 3.839,
+      "layout": 0.151,
+      "ink": 6.066,
+      "detail": 0.257,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p12.jpg": {
+      "score": 2.058,
+      "layout": 0.023,
+      "ink": 4.158,
+      "detail": 0.028,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p13.jpg": {
+      "score": 4.78,
+      "layout": 0.328,
+      "ink": 5.358,
+      "detail": 0.449,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p14.jpg": {
+      "score": 5.007,
+      "layout": 0.3,
+      "ink": 6.3,
+      "detail": 0.465,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p15.jpg": {
+      "score": 2.143,
+      "layout": 0.088,
+      "ink": 3.332,
+      "detail": 0.113,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p16.jpg": {
+      "score": 5.379,
+      "layout": 0.382,
+      "ink": 5.836,
+      "detail": 0.579,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p17.jpg": {
+      "score": 2.975,
+      "layout": 0.15,
+      "ink": 4.187,
+      "detail": 0.213,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p18.jpg": {
+      "score": 4.949,
+      "layout": 0.331,
+      "ink": 5.694,
+      "detail": 0.598,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p19.jpg": {
+      "score": 3.728,
+      "layout": 0.175,
+      "ink": 5.446,
+      "detail": 0.287,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p20.jpg": {
+      "score": 3.853,
+      "layout": 0.18,
+      "ink": 5.655,
+      "detail": 0.242,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p21.jpg": {
+      "score": 4.566,
+      "layout": 0.261,
+      "ink": 5.945,
+      "detail": 0.398,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p22.jpg": {
+      "score": 3.778,
+      "layout": 0.149,
+      "ink": 5.978,
+      "detail": 0.245,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p23.jpg": {
+      "score": 5.21,
+      "layout": 0.388,
+      "ink": 5.371,
+      "detail": 0.544,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p24.jpg": {
+      "score": 3.511,
+      "layout": 0.177,
+      "ink": 4.938,
+      "detail": 0.267,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p25.jpg": {
+      "score": 6.02,
+      "layout": 0.47,
+      "ink": 5.856,
+      "detail": 0.783,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p26.jpg": {
+      "score": 6.04,
+      "layout": 0.471,
+      "ink": 5.89,
+      "detail": 0.785,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p27.jpg": {
+      "score": 4.91,
+      "layout": 0.315,
+      "ink": 5.853,
+      "detail": 0.524,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p28.jpg": {
+      "score": 3.392,
+      "layout": 0.134,
+      "ink": 5.362,
+      "detail": 0.192,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p29.jpg": {
+      "score": 6.042,
+      "layout": 0.478,
+      "ink": 5.783,
+      "detail": 0.783,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p30.jpg": {
+      "score": 6.03,
+      "layout": 0.468,
+      "ink": 5.914,
+      "detail": 0.78,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p31.jpg": {
+      "score": 5.808,
+      "layout": 0.436,
+      "ink": 5.928,
+      "detail": 0.736,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p32.jpg": {
+      "score": 3.21,
+      "layout": 0.1,
+      "ink": 5.484,
+      "detail": 0.162,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p33.jpg": {
+      "score": 4.029,
+      "layout": 0.22,
+      "ink": 5.402,
+      "detail": 0.298,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p34.jpg": {
+      "score": 4.411,
+      "layout": 0.242,
+      "ink": 5.905,
+      "detail": 0.392,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p35.jpg": {
+      "score": 3.37,
+      "layout": 0.127,
+      "ink": 5.412,
+      "detail": 0.212,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p36.jpg": {
+      "score": 3.337,
+      "layout": 0.111,
+      "ink": 5.603,
+      "detail": 0.164,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p37.jpg": {
+      "score": 3.282,
+      "layout": 0.101,
+      "ink": 5.639,
+      "detail": 0.161,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p38.jpg": {
+      "score": 3.278,
+      "layout": 0.101,
+      "ink": 5.627,
+      "detail": 0.162,
+      "aspect": 0
+    },
+    "PptxGenJS_Demo_Table_20250731185903237_p39.jpg": {
+      "score": 1.213,
+      "layout": 0.027,
+      "ink": 2.245,
+      "detail": 0.035,
+      "aspect": 0
+    },
+    "Radar1.jpg": {
+      "score": 4.299,
+      "layout": 0.356,
+      "ink": 3.865,
+      "detail": 0.804,
+      "aspect": 0
+    },
+    "RichText1.jpg": {
+      "score": 2.458,
+      "layout": 0.142,
+      "ink": 3.184,
+      "detail": 0.208,
+      "aspect": 0
+    },
+    "SVG1.jpg": {
+      "score": 2.133,
+      "layout": 0.116,
+      "ink": 2.868,
+      "detail": 0.163,
+      "aspect": 0
+    },
+    "Sections1.jpg": {
+      "score": 1.75,
+      "layout": 0.094,
+      "ink": 2.375,
+      "detail": 0.137,
+      "aspect": 0
+    },
+    "Shape1.jpg": {
+      "score": 4.638,
+      "layout": 0.343,
+      "ink": 4.821,
+      "detail": 0.462,
+      "aspect": 0
+    },
+    "Tables1.jpg": {
+      "score": 2.762,
+      "layout": 0.262,
+      "ink": 1.962,
+      "detail": 0.308,
+      "aspect": 0
+    },
+    "Text1.jpg": {
+      "score": 1.862,
+      "layout": 0.095,
+      "ink": 2.61,
+      "detail": 0.141,
+      "aspect": 0
+    },
+    "Text2.jpg": {
+      "score": 2.212,
+      "layout": 0.083,
+      "ink": 3.566,
+      "detail": 0.133,
+      "aspect": 0
+    },
+    "Waterfall1.jpg": {
+      "score": 1.168,
+      "layout": 0.095,
+      "ink": 1.077,
+      "detail": 0.126,
+      "aspect": 0
+    }
+  }
+}

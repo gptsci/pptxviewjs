@@ -1,0 +1,15 @@
+# Build outputs
+dist/
+coverage/
+
+# Dependencies
+node_modules/
+
+# Test files
+test/
+examples/
+legend/
+
+# Other files
+*.min.js
+*.map
