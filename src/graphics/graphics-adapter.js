@@ -23,6 +23,8 @@
 
 // CoordinateTransform will be available from utils.js loaded globally
 
+import { hasRtlText, orderRunsVisually } from '../utils/bidi.js';
+
 // Import graphics components if they exist
 if (typeof AscCommon === 'undefined') {
     window.AscCommon = {};
@@ -7632,6 +7634,15 @@ class CDrawingDocument {
                     lineStartX = textAreaX + textAreaWidth - alignWidth;
                 }
 
+                const rtl = !!paraProps.rtl;
+                let rtlEdge = textAreaX + textAreaWidth - Math.max(0, effectiveLeftMargin);
+                const rtlStart = () => {
+                    if (alignment === 'center') {return textAreaX + (rtlEdge - textAreaX - alignWidth) / 2;}
+                    if (alignment === 'left' || (alignment === 'justify' && (!line.isLastLine || paraProps.alignDistributed))) {return textAreaX;}
+                    return rtlEdge - alignWidth;
+                };
+                if (rtl) {lineStartX = rtlStart();}
+
                 // Calculate proper baseline position for text using scaled font size
                 const baseFontSize = paraProps.fontSize || 12;
                 const scaleFactor = this.getTextScaleFactor();
@@ -7675,6 +7686,13 @@ class CDrawingDocument {
                         if (keepAlignment) {
                             bulletX = lineStartX - bulletWidth - firstRunFontSize * scaleFactor * 0.3;
                         }
+                        if (rtl) {
+                            const gap = firstRunFontSize * scaleFactor * 0.3;
+                            bulletX = textAreaX + textAreaWidth - (indentLeft + hangingIndent) - bulletWidth;
+                            rtlEdge = Math.min(textAreaX + textAreaWidth - indentLeft, bulletX - gap);
+                            lineStartX = rtlStart();
+                            if (alignment === 'center' || alignment === 'left') {bulletX = lineStartX + alignWidth + gap;}
+                        }
                         this.renderBullet(paraProps.bullet, bulletX, baselineY, bulletParaProps, bulletIndex, levelCounters);
                         
                         // Text starts at indentLeft (the full left margin - this is where continuation lines start)
@@ -7686,7 +7704,7 @@ class CDrawingDocument {
                         const expectedTextStartX = textAreaX + indentLeft;
                         
                         // If bullet extends past where text should start, push text right
-                        if (keepAlignment) {
+                        if (rtl || keepAlignment) {
                             // lineStartX already reflects the paragraph alignment
                         } else if (bulletEndX + minSpacing > expectedTextStartX) {
                             lineStartX = bulletEndX + minSpacing;
@@ -7708,12 +7726,14 @@ class CDrawingDocument {
                         for (let r = 0; r < lastInkIndex; r++) {
                             if (!line.runs[r].isTab && line.runs[r].text && !/\S/.test(line.runs[r].text)) {gaps++;}
                         }
-                        const free = (textAreaX + textAreaWidth) - lineStartX - alignWidth;
+                        const free = (rtl ? rtlEdge : textAreaX + textAreaWidth) - lineStartX - alignWidth;
                         if (gaps > 0 && free > 0) {justifyExtra = free / gaps;}
                     }
                 }
-                for (let runIndex = 0; runIndex < line.runs.length; runIndex++) {
-                    const runData = line.runs[runIndex];
+                const visualRuns = orderRunsVisually(line.runs, rtl, (piece, props) => this.measureRunText(piece, props));
+                if (visualRuns !== line.runs) {lastInkIndex = visualRuns.length - 1;}
+                for (let runIndex = 0; runIndex < visualRuns.length; runIndex++) {
+                    const runData = visualRuns[runIndex];
                     const { text, runProps } = runData;
                     if (paraProps._tx) {
                         if (runData.isTab) {
@@ -7830,7 +7850,7 @@ class CDrawingDocument {
                         }
                     }
 
-                    currentX = this.renderRunTextStandard(textToRender, currentX, renderY, runProps, textAreaX + textAreaWidth);
+                    currentX = this.renderRunTextStandard(textToRender, currentX, renderY, runProps, textAreaX + textAreaWidth, runData.rtl);
 
                     // Restore context after text effects
                     if (hasTextEffect && effectCtx) {
@@ -8196,6 +8216,7 @@ class CDrawingDocument {
 
             // Render the bullet at the provided x position (already calculated correctly in caller)
             // The x position passed in is already the correct bullet position (indentLeft + hangingIndent)
+            if (paraProps.rtl) {ctx.direction = 'rtl'; ctx.textAlign = 'left';}
             ctx.fillText(bulletText, x, y);
 
         } catch (error) { /* intentionally empty */ } finally {
@@ -8276,7 +8297,7 @@ class CDrawingDocument {
     /**
      * Render run text character-by-character
      */
-    renderRunTextStandard(text, startX, y, runProps, maxX) {
+    renderRunTextStandard(text, startX, y, runProps, maxX, rtl) {
         const ctx = this.graphics.context;
         if (!ctx || !text) {return startX;}
 
@@ -8291,6 +8312,12 @@ class CDrawingDocument {
         // Handle emoji and multi-byte Unicode characters properly
         const textArray = Array.from(text); // This properly handles Unicode code points
         
+        if (rtl) {
+            ctx.save(); ctx.direction = 'rtl'; ctx.textAlign = 'left';
+            ctx.fillText(text, currentX, y);
+            currentX += ctx.measureText(text).width; ctx.restore();
+            textArray.length = 0;
+        }
         for (let i = 0; i < textArray.length; i++) {
             const char = textArray[i];
 
@@ -8569,6 +8596,11 @@ class CDrawingDocument {
         ctx.save();
         this.setupStandardFont(runProps);
 
+        if (hasRtlText(text)) {
+            const width = ctx.measureText(text).width;
+            ctx.restore();
+            return width;
+        }
         // Measure text character by character for accuracy
         let totalWidth = 0;
         for (let i = 0; i < text.length; i++) {
@@ -9832,6 +9864,7 @@ class CDrawingDocument {
         if (!el || typeof el.getAttribute !== 'function') {return p;}
         const a = (n) => el.getAttribute(n);
         if (a('algn') !== null) {p.algn = a('algn');}
+        if (a('rtl') !== null) {p.rtl = a('rtl') === '1' || a('rtl') === 'true';}
         if (a('marL') !== null) {p.marL = parseInt(a('marL'), 10) || 0;}
         if (a('marR') !== null) {p.marR = parseInt(a('marR'), 10) || 0;}
         if (a('indent') !== null) {p.indent = parseInt(a('indent'), 10) || 0;}
@@ -10066,6 +10099,7 @@ class CDrawingDocument {
             level,
             align: alignmentMap[eff.algn] || 'left',
             alignDistributed: eff.algn === 'dist',
+            rtl: !!eff.rtl,
             lineHeight: 100,
             lineSpacing: eff.lnSpc || { pct: 1 },
             lnSpcReduction: lnReduction,
